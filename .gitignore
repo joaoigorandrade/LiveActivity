@@ -1,0 +1,15 @@
+# Xcode / Tuist
+*.xcodeproj
+*.xcworkspace
+Derived/
+.build/
+build/
+DerivedData/
+xcuserdata/
+.DS_Store
+
+# Backend
+backend/.env
+backend/*.p8
+backend/tokens.json
+node_modules/
